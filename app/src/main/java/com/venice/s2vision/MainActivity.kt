@@ -92,7 +92,7 @@ class MainActivity : Activity() {
     }
 
     private fun openOverlay() {
-        val i = Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION, Uri.parse("package:$packageName"))
+        val i = Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)
         runCatching { startActivity(i) }.onFailure { note("Нет экрана разрешений оверлея") }
     }
 
